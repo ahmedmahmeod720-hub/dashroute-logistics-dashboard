@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم الذكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">DashRoute <span class="logo-dot">.</span></div>
+            <ul class="nav-menu">
+                <li><span class="menu-link active" data-page="home">الرئيسية</span></li>
+                <li><span class="menu-link" data-page="orders">الطلبات</span></li>
+                <li><span class="menu-link" data-page="drivers">المناديب</span></li>
+                <li><span class="menu-link" data-page="reports">التقارير</span></li>
+            </ul>
+            <div class="nav-btn-group">
+                <button class="profile-btn">الحساب الشخصي</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content-wrapper">
+
+        <section id="page-home" class="page-section active-page">
+            <div class="dashboard-header">
+                <div class="title-area">
+                    <h2>الصفحة الرئيسية</h2>
+                    <p>مرحباً بك في نظام إدارة شحنات بولاق الدكرور</p>
+                </div>
+            </div>
+
+            <div class="grid-stats">
+                <div class="grid-item">
+                    <div class="item-data">
+                        <span class="label">إجمالي أوردرات اليوم</span>
+                        <span class="num-value">142 أوردر</span>
+                    </div>
+                    <div class="item-icon icon-blue">📦</div>
+                </div>
+                <div class="grid-item status-success">
+                    <div class="item-data">
+                        <span class="label">الأرباح المحققة</span>
+                        <span class="num-value">3,500 ج.م</span>
+                    </div>
+                    <div class="item-icon icon-green">💰</div>
+                </div>
+                <div class="grid-item status-warning">
+                    <div class="item-data">
+                        <span class="label">شحنات قيد الانتظار</span>
+                        <span class="num-value">12 shحنة</span>
+                    </div>
+                    <div class="item-icon icon-yellow">⏳</div>
+                </div>
+            </div>
+
+            <div class="text-card">
+                <h3>نظرة عامة على التشغيل</h3>
+                <p>النظام يعمل حالياً بكفاءة مستقرة. تم توجيه أغلب المناديب لتغطية الشوارع الرئيسية مثل شارع همفرس وشارع العشرين لتفادي التكدس، ويتم تحديث البيانات أولاً بأول.</p>
+            </div>
+        </section>
+
+        <section id="page-orders" class="page-section">
+            <div class="dashboard-header">
+                <div class="title-area">
+                    <h2>إدارة الطلبات وشحنات الدليفري</h2>
+                    <p>تتبع الحالات الفورية وتوزيع العناوين</p>
+                </div>
+            </div>
+
+            <div class="table-section">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>رقم الأوردر</th>
+                            <th>العميل</th>
+                            <th>العنوان بالتفصيل</th>
+                            <th>المندوب المسؤول</th>
+                            <th>الحالة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#1024</td>
+                            <td>أحمد رأفت</td>
+                            <td>شارع همفرس - العشرين</td>
+                            <td>كريم صبري</td>
+                            <td><span class="badge badge-success">تم التوصيل</span></td>
+                        </tr>
+                        <tr>
+                            <td>#1025</td>
+                            <td>مصطفى محمود</td>
+                            <td>صفط اللبن - بجوار الدائري</td>
+                            <td>محمد علي</td>
+                            <td><span class="badge badge-pending">جاري التوصيل</span></td>
+                        </tr>
+                        <tr>
+                            <td>#1026</td>
+                            <td>محمود عبد الله</td>
+                            <td>شارع ناهيا الرئيسي</td>
+                            <td>هاني عصام</td>
+                            <td><span class="badge badge-success">تم التوصيل</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="page-drivers" class="page-section">
+            <div class="dashboard-header">
+                <div class="title-area">
+                    <h2>طاقم كباتن الدليفري</h2>
+                    <p>متابعة وتوزيع خطوط السير اليومية</p>
+                </div>
+            </div>
+
+            <div class="drivers-list">
+                <div class="driver-card">
+                    <div class="driver-info">
+                        <h4>الكابتن: كريم صبري</h4>
+                        <p>المنطقة الحالية: شارع همفرس</p>
+                    </div>
+                    <span class="badge badge-success">نشط حالياً</span>
+                </div>
+                <div class="driver-card">
+                    <div class="driver-info">
+                        <h4>الكابتن: محمد علي</h4>
+                        <p>المنطقة الحالية: صفط اللبن</p>
+                    </div>
+                    <span class="badge badge-success">نشط حالياً</span>
+                </div>
+                <div class="driver-card">
+                    <div class="driver-info">
+                        <h4>الكابتن: هاني عصام</h4>
+                        <p>المنطقة الحالية: شارع ناهيا</p>
+                    </div>
+                    <span class="badge badge-pending">في استراحة</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="page-reports" class="page-section">
+            <div class="dashboard-header">
+                <div class="title-area">
+                    <h2>التقارير والإحصاءات العامة</h2>
+                    <p>تحليل الأداء الأسبوعي ونسب تسليم الأوردرات</p>
+                </div>
+            </div>
+
+            <div class="text-card">
+                <h3>ملخص الأداء المالي واللوجستي</h3>
+                <p>نسبة التوصيل الناجح هذا الأسبوع وصلت إلى 96%، وهي نسبة ممتازة جداً ومستقرة مقارنة بالأسبوع الماضي. تم تقليص وقت الانتظار للأوردرات بفضل تحسين توزيع المناديب على مربعات بولاق الدكرور.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
